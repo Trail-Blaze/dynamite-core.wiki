@@ -1,5 +1,7 @@
 # SUPPORTED CLIENTS
 
+Check a version, pick one, and then install it with [EasyInstaller](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest), following the instructions provided with the [launcher](https://trail-blaze.github.io/cdn/#steps-to-install)
+
 | Version                                      | Testing Status |
 | -------------------------------------------- | ---------------------------------------- |
 | ++Fortnite+Release-2.5-CL-3889387-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
