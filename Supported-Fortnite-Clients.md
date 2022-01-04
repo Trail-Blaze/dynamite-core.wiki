@@ -4,7 +4,7 @@ Check a version, pick one, and then install it with [EasyInstaller](https://gith
 
 ## Don't know how to use EasyInstaller? Follow this clip:
 
-[Clip On Using EasyInstaller [REDIRECTS TO YOUTUBE]](https://youtu.be/xm41eXWLoTs?t=66)
+[![Clip On Using EasyInstaller](https://img.youtube.com/vi/xm41eXWLoTs/0.jpg)](https://youtu.be/xm41eXWLoTs?t=66)
 
 
 The codes below refer to the selections in EasyInstaller.
