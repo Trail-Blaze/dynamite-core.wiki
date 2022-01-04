@@ -1,13 +1,13 @@
 # SUPPORTED CLIENTS [CURRENT]
 
-Check a version, pick one, and then install it with [EasyInstaller](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest), afterward following the instructions provided with the [launcher](https://trail-blaze.github.io/cdn/#steps-to-install)
+Check a version, pick one, and then install it with [**EasyInstaller**](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest), afterward following the instructions provided with the [**launcher**](https://trail-blaze.github.io/cdn/#steps-to-install)
 
-## Don't know how to use EasyInstaller? Follow this clip:
+## Don't know how to use [**EasyInstaller**](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest)? Follow this clip:
 
 [![Clip On Using EasyInstaller](https://img.youtube.com/vi/xm41eXWLoTs/0.jpg)](https://youtu.be/xm41eXWLoTs?t=66)
 
 
-The codes below refer to the selections in EasyInstaller.
+The codes below refer to the selections in [**EasyInstaller**](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest).
 
 | Version                                      | Testing Status |
 | -------------------------------------------- | ---------------------------------------- |
