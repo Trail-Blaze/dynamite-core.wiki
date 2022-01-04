@@ -2,6 +2,13 @@
 
 Check a version, pick one, and then install it with [EasyInstaller](https://github.com/Kyiro/Fortnite-ManifestsArchive/releases/latest), afterward following the instructions provided with the [launcher](https://trail-blaze.github.io/cdn/#steps-to-install)
 
+## Don't know how to use EasyInstaller? Follow this clip:
+
+[Clip On Using EasyInstaller [REDIRECTS TO YOUTUBE]](https://youtu.be/xm41eXWLoTs?t=66)
+
+
+The codes below refer to the selections in EasyInstaller.
+
 | Version                                      | Testing Status |
 | -------------------------------------------- | ---------------------------------------- |
 | ++Fortnite+Release-2.5-CL-3889387-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
