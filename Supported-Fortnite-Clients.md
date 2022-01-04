@@ -89,9 +89,9 @@ The codes below refer to the selections in [**EasyInstaller**](https://github.co
 | ++Fortnite+Release-13.00-CL-13715544-Windows | TESTED **[WORKS]** |
 | ++Fortnite+Release-13.20-CL-13777676-Windows | UNTESTED   |
 | ++Fortnite+Release-13.30-CL-13884634-Windows | UNTESTED   |
-| ++Fortnite+Release-13.40-CL-14008768-Windows | UNTESTED   |
-| ++Fortnite+Release-13.40-CL-14036559-Windows | UNTESTED   |
-| ++Fortnite+Release-13.40-CL-14113327-Windows | UNTESTED   |
+| ++Fortnite+Release-13.40-CL-14008768-Windows | TESTED **[WORKS]**    |
+| ++Fortnite+Release-13.40-CL-14036559-Windows | TESTED **[WORKS]**    |
+| ++Fortnite+Release-13.40-CL-14113327-Windows | TESTED **[WORKS]**    |
 | ++Fortnite+Release-14.00-CL-14173417-Windows | UNTESTED   |
 | ++Fortnite+Release-14.00-CL-14199892-Windows | UNTESTED   |
 | ++Fortnite+Release-14.00-CL-14211474-Windows | UNTESTED   |
