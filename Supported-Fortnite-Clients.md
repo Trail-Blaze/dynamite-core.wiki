@@ -44,9 +44,9 @@ The codes below refer to the selections in [**EasyInstaller**](https://github.co
 | ++Fortnite+Release-10.20-CL-8456527-Windows  | UNTESTED   |
 | ++Fortnite+Release-10.30-CL-8569414-Windows  | UNTESTED   |
 | ++Fortnite+Release-10.31-CL-8723043-Windows  | UNTESTED   |
-| ++Fortnite+Release-10.40-CL-8970213-Windows  | TESTED **[WORKS]** |
-| ++Fortnite+Release-10.40-CL-9302865-Windows  | TESTED **[WORKS]** |
-| ++Fortnite+Release-10.40-CL-9380822-Windows  | TESTED **[WORKS]** |
+| ++Fortnite+Release-10.40-CL-8970213-Windows  | TESTED **[WORKS - WORKS BEST AT THIS POINT IN TIME]** |
+| ++Fortnite+Release-10.40-CL-9302865-Windows  | TESTED **[WORKS - WORKS BEST AT THIS POINT IN TIME]** |
+| ++Fortnite+Release-10.40-CL-9380822-Windows  | TESTED **[WORKS - WORKS BEST AT THIS POINT IN TIME]** |
 | ++Fortnite+Release-11.00-CL-9562734-Windows  | UNTESTED **[POSSIBLY WORKS]** |
 | ++Fortnite+Release-11.00-CL-9603448-Windows  | UNTESTED **[POSSIBLY WORKS]** |
 | ++Fortnite+Release-11.01-CL-9728272-Windows  | UNTESTED **[POSSIBLY WORKS]** |
