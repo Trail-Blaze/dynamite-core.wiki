@@ -41,6 +41,8 @@ There is one main rule which must be followed by all backends before being poste
 The only existing rule at this time is for the backend to include one small file, called `bak-release`.
 In this file it should include the following information in the following format.
 
+> Also note that **ALL `backend/bundle`** packages must be zipped in a `.zip` file!
+
 ```YAML
 dist_name: "Dynamite"
 type: "Standard, No-ingame"
