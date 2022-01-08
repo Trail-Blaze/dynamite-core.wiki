@@ -12,6 +12,10 @@ type: "backend/bundle" # Could be either [backend/bundle, backend/binary], PAKCH
 create_shortcut: True # TBD. This property is unsupported at this time
 ```
 
+This file is required by the [**scoop-publisher**](https://github.com/Trail-Blaze/scoop-publisher/releases) program in order to publish your module to Scoop.
+
+This file along with the icon of your application should be included in the `C:\Blaze\WizardOfRepo\app` directory.
+
 ## `Type`
 
 The `type` property is what describes what type of package this is. There are a total of **THREE** types of packages which can currently be posted to Scoop.
