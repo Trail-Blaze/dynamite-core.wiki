@@ -80,7 +80,7 @@ What is the filename or command you should run in order to start your backend?
 
 ## PAKCHUNK
 
-PAKCHUNK is another way Blaze refers to a custom PAK file which is loaded into Fortnite with the filename of `pakchunk10_NAME-WindowsClient.pak`.
+PAKCHUNK is another way Blaze refers to a custom PAK file which is loaded into Fortnite with the filename of `pakchunk_NAME-WindowsClient.pak`.
 Use this `type` if your mod is one of those.
 
 
