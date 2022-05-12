@@ -7,7 +7,7 @@ package_name: "Generic"
 package_version: "1.0.0"
 description: "Lorem ipsum Dolor"
 package_location: "https://packages.blazehosted.ml/dynex/generic.zip"
-publisher_website: "https://example.com"
+publisher_website: "https://example.com" # Optional 
 type: "backend/bundle" # Could be either [backend/bundle, backend/binary], PAKCHUNK or DLL. Here it is set as backend/bundle
 create_shortcut: True # TBD. This property is unsupported at this time
 ```
