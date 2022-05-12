@@ -3,6 +3,7 @@ The `setup.yml` is a file which includes the properties of a package that is pos
 An example file is shown below:
 
 ```YAML
+fn_compat: "10.40" # Version of Fortnite package is compatible with (paks only)
 package_name: "Generic"
 package_version: "1.0.0"
 description: "Lorem ipsum Dolor"
