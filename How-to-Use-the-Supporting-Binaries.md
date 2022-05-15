@@ -35,5 +35,5 @@ Key:
 
 ## `watson-injects64_SEH` [STAGE 2]
 
-- **Description.** Injects DLL into Fortnite to allow it to communicate with the Blaze backend running on port specified in DLL source code
+- **Description.** Injects DLL into Fortnite to allow it to communicate with the Blaze backend running on port specified in [DLL source code](https://github.com/WorkingRobot/Platanium/blob/master/curlhooks.h#L5)
   - **USAGE.** `dll_path [process_name]` 
