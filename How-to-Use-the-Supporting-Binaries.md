@@ -1,7 +1,7 @@
 ## Rocket 1.1 - The Blaze Bootstrapper CLI
 
 ```js
-KICKSTART.BAT fn_path from_fl fltoken bypass username [delay]
+ROCKET.BAT fn_path from_fl fltoken bypass username [delay]
 ```
 
 ### Description
@@ -40,5 +40,5 @@ Backend.
 ### Example
 
 ```js
-    KICKSTART "C:\Fortnite\Binaries\Win64\" eac 87a0c99d9aa3ab5bb6a36C25 platinum DummyUser 5
+    ROCKET "C:\Fortnite\Binaries\Win64\" eac 87a0c99d9aa3ab5bb6a36C25 platinum DummyUser 5
 ```
