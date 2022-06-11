@@ -1,4 +1,4 @@
-## Rocket 1.1 - The Blaze Bootstrapper CLI
+## [Rocket](https://github.com/trail-blaze/rocket) 1.1 - The Blaze Bootstrapper CLI
 
 ```js
 ROCKET.BAT fn_path from_fl fltoken bypass username [delay]
