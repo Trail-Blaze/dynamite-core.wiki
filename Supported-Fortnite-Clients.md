@@ -11,13 +11,13 @@ The codes below refer to the selections in [**EasyInstaller**](https://github.co
 
 | Version                                      | Testing Status |
 | -------------------------------------------- | ---------------------------------------- |
-| ++Fortnite+Release-2.5-CL-3889387-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-3.0.0-CL-3901517-Windows  | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-3.1-CL-3917250-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-4.0-CL-4039451-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-4.1-CL-4053532-Windows    | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-7.30-CL-4834550-Windows   | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
-| ++Fortnite+Release-7.40-CL-5046157-Windows   | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
+| ++Fortnite+Release-2.5-CL-3889387-Windows    | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-3.0.0-CL-3901517-Windows  | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-3.1-CL-3917250-Windows    | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-4.0-CL-4039451-Windows    | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-4.1-CL-4053532-Windows    | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-7.30-CL-4834550-Windows   | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
+| ++Fortnite+Release-7.40-CL-5046157-Windows   | UNTESTED **[UNLIKELY TO WORK AT ALL]** |
 | ++Fortnite+Release-8.00-CL-5203069-Windows   | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
 | ++Fortnite+Release-8.20-CL-5625478-Windows   | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
 | ++Fortnite+Release-8.30-CL-5793395-Windows   | UNTESTED **[MOST LIKELY DOES NOT WORK]** |
