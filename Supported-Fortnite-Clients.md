@@ -101,7 +101,7 @@ The codes below refer to the selections in [**EasyInstaller**](https://github.co
 | ++Fortnite+Release-14.20-CL-14354056-Windows | UNTESTED   |
 | ++Fortnite+Release-14.20-CL-14375974-Windows | UNTESTED   |
 | ++Fortnite+Release-14.20-CL-14384759-Windows | UNTESTED   |
-| ++Fortnite+Release-14.30-CL-14456520-Windows | UNTESTED   |
+| ++Fortnite+Release-14.30-CL-14456520-Windows | TESTED **[WORKS]**   |
 | ++Fortnite+Release-14.40-CL-14512399-Windows | UNTESTED   |
 | ++Fortnite+Release-14.40-CL-14550713-Windows | UNTESTED   |
 | ++Fortnite+Release-14.50-CL-14617811-Windows | UNTESTED   |
