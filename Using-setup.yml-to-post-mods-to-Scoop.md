@@ -49,13 +49,13 @@ In this file it should include the following information in the following format
 > Also note that **ALL `backend/bundle`** packages must be zipped in a `.zip` file!
 
 ```YAML
-dist_name: "Dynamite"
+name: "Dynamite"
 type: "Standard, No-ingame"
 rel: "1.42.7"
-boot: "node app"
+entrypoint: "node app"
 ```
 
-### `dist_name`
+### `name`
 
 The distribution name of your backend.
 
@@ -81,7 +81,7 @@ Here are a few that you can try:
 
 What version of backend is this?
 
-### `boot`
+### `entrypoint`
 
 What is the filename or command you should run in order to start your backend?
 
