@@ -4,12 +4,12 @@ An example file is shown below:
 
 ```YAML
 fn_compat: "10.40" # Version of Fortnite package is compatible with (paks only)
-package_name: "Generic"
-package_version: "1.0.0"
-description: "Lorem ipsum Dolor"
-package_location: "https://packages.blazehosted.ml/dynex/generic.zip"
-publisher_website: "https://example.com" # Optional 
+name: "Generic"
+version: "1.0.0"
 type: "backend/bundle" # Could be either [backend/bundle, backend/binary], PAKCHUNK or DLL. Here it is set as backend/bundle
+URL: "https://packages.blazehosted.ml/dynex/generic.zip"
+description: "Lorem ipsum Dolor"
+publisher_website: "https://example.com" # Optional 
 create_shortcut: True # TBD. This property is unsupported at this time
 ```
 
@@ -62,7 +62,8 @@ The distribution name of your backend.
 ### `type`
 
 What features/limitations your backend has. In the case of Dynamite it is `Standard, No-ingame`. In the case of Rift, it is `Multiplayer, In-game`.
-It does not really matter what you put here, but here are a few that you can try and are recommended you put if your backend matches one of the following for clarity:
+It does not really matter what you put here, but it must be short and concise. 
+Here are a few that you can try:
 
 #### A Few Backend Types
 
